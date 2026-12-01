@@ -95,7 +95,11 @@
       "ERICSSON RBS 6630 (Radio 4418)",
       "ERICSSON RBS 6601 (RRUS 12)",
       "ERICSSON RBS 6630 (RRUS 12)",
-      "AVQG"
+      "AVQG",
+      "ERICSSON RBS 6601 (Radio 4461HP)",
+      "ERICSSON RBS 6630 (Radio 4461HP)",
+      "ERICSSON RBS 6631 (Radio 4461HP)",
+      "ERICSSON RBS 6655 (Radio 4461HP)"
     ],
     "Anten": [
       "4P-4M-A2",
