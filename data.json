@@ -98,7 +98,9 @@
       "AVQG",
       "ERICSSON RBS 6630 (Radio 4461HP)",
       "ERICSSON RBS 6631 (Radio 4461HP)",
-      "ERICSSON RBS 6655 (Radio 4461HP)"
+      "ERICSSON RBS 6655 (Radio 4461HP)",
+      "ERICSSON RBS 6630 (Radio 4407)",
+      "ERICSSON RBS 6630 (Radio 4471HP)"
     ],
     "Anten": [
       "4P-4M-A2",
